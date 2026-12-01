@@ -721,10 +721,6 @@ Revision checklist:
 
 
 
-### image
-![Day 24 illustrative sample](images/day-24.png)
-
-
 
 ### Learning outcome
 Consolidated the topics and recognised the importance of responsible testing, accurate documentation and continued learning.
