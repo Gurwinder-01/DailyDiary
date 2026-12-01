@@ -44,8 +44,6 @@ ls
 - `pwd` prints the present working directory.
 - `ls` lists files and folders in the current directory.
 
-### Suggested practical activity
-Open a terminal window. Run each command separately and read the result. Compare the directory shown by `pwd` with the folders listed by `ls`. Do not copy a sample output as if it came from your own computer.
 
 ### image
 ![Day 01 illustrative sample](images/day-01.png)
@@ -78,8 +76,6 @@ ls
 - `pwd` confirms the current location.
 - `ls` shows the directory contents.
 
-### Suggested practical activity
-Create the folder in a location where you have permission. Enter it with `cd`, confirm the path with `pwd`, and check its contents with `ls`. If the folder already exists, choose another practice name rather than deleting anything important.
 
 ### image
 ![Day 02 illustrative sample](images/day-02.png)
@@ -110,8 +106,7 @@ cat day-notes.txt
 - `>>` appends output.
 - `cat` displays the file content.
 
-### Suggested practical activity
-Use a test file in the practice folder. Run the first `echo` command and view the file. Then run the append command and view it again. Observe how the content changes.
+
 
 ### image
 ![Day 03 illustrative sample](images/day-03.png)
@@ -143,9 +138,6 @@ whatis ls
 - `man` opens the manual page.
 - `whatis` gives a short description when the manual database is available.
 
-### Suggested practical activity
-Read the help output for `ls`. Identify an option and explain what it does. Open the manual page and navigate through it; press `q` to exit the manual viewer.
-
 ###  image
 ![Day 04 illustrative sample](images/day-04.png)
 
@@ -175,8 +167,7 @@ sudo apt remove <package-name>
 sudo apt autoremove
 ```
 
-### Suggested practical activity
-Review what each command does. Search for a package to see how package information is displayed. Run commands that change the system only when instructed and authorised. Check the package name before installing or removing anything.
+
 
 ### image
 ![Day 05 illustrative sample](images/day-05.png)
@@ -206,8 +197,6 @@ groups
 - `id` shows the user ID, primary group ID and supplementary groups.
 - `groups` lists the groups associated with the current account.
 
-### Suggested practical activity
-Run the commands and compare the information. Notice that the numerical user and group IDs identify accounts internally. Do not change user membership unless the administrator or trainer has authorised it.
 
 ### image
 ![Day 06 illustrative sample](images/day-06.png)
@@ -239,8 +228,7 @@ chmod u+x script.sh
 - `644` gives the owner read/write and group/others read access.
 - `u+x` adds execute permission for the owner.
 
-### Suggested practical activity
-Use a temporary file. View its permissions before changing them, apply one mode, and view the result again. Avoid changing permissions on system files or shared files.
+
 
 ### image
 ![Day 07 illustrative sample](images/day-07.png)
@@ -265,8 +253,7 @@ umask
 ```
 The `chown` command can change file ownership when the account has the required privileges.
 
-### Suggested practical activity
-Inspect a practice file using `stat`. Identify its size, file type and permission information. Run `umask` and discuss how a default mask affects permissions on newly created files.
+
 
 ### image
 ![Day 08 illustrative sample](images/day-08.png)
@@ -293,8 +280,7 @@ tail -n 5 <log-file>
 ```
 A log can be displayed with `cat` or inspected a few lines at a time with `tail`, provided the user has permission.
 
-### Suggested practical activity
-List the available log files on the training system. If instructed, view a permitted log and identify its timestamp and message fields. Do not copy sensitive log details into a public repository.
+
 
 ### image
 ![Day 09 illustrative sample](images/day-09.png)
@@ -322,8 +308,6 @@ journalctl -u ssh
 ssh -V
 ```
 
-### Suggested practical activity
-Use only logs that you are allowed to view. Review the SSH version information or discuss the login process using the approved lab details. Never include passwords or private keys in notes or screenshots.
 
 ### image
 ![Day 10 illustrative sample](images/day-10.png)
@@ -350,8 +334,6 @@ Example IPv6: 2001:db8::10
 ```
 These are documentation examples, not the user's actual network addresses.
 
-### Suggested practical activity
-Review the two formats and identify which uses dotted-decimal notation and which uses colon-separated hexadecimal groups. Do not publish private network details unless required and approved.
 
 ### image
 ![Day 11 illustrative sample](images/day-11.png)
@@ -382,8 +364,6 @@ Example MAC format:
 00:11:22:33:44:55
 ```
 
-### Suggested practical activity
-Prepare a revision table of the five classes using the training notes. Explain that an IP address is a logical network-layer address while a MAC address is used for link-layer delivery.
 
 ### image
 ![Day 12 illustrative sample](images/day-12.png)
@@ -421,8 +401,8 @@ The OSI model is a conceptual framework that divides network communication into 
 - Presentation: data representation.
 - Application: services used by applications.
 
-### Suggested practical activity
-Write the layers in order and explain each in one sentence. Use the same layer names as the course material.
+
+
 
 ### image
 ![Day 13 illustrative sample](images/day-13.png)
@@ -451,8 +431,7 @@ Lab review checklist:
 [ ] Scope approved by trainer
 ```
 
-### Suggested practical activity
-Review the lab setup and confirm which virtual machine is the authorised target. Do not connect an intentionally vulnerable system to a public network or scan systems outside the approved scope.
+
 
 ### image
 ![Day 14 illustrative sample](images/day-14.png)
@@ -481,8 +460,6 @@ Training connection checklist:
 5. Disconnect when the session is complete.
 ```
 
-### Suggested practical activity
-Follow the platform's own instructions and use only the profile issued for the training environment. Do not share `.ovpn` files, credentials, keys or tokens.
 
 ###  image
 ![Day 15 illustrative sample](images/day-15.png)
@@ -508,8 +485,7 @@ rustscan --version
 ```
 Use a scan command only when the trainer has provided an approved target and scope. Record the exact command and actual result if a scan was genuinely performed.
 
-### Suggested practical activity
-Review the RustScan project information and setup instructions. Do not invent target addresses, open ports or scan results for the diary.
+
 
 ### image
 ![Day 16 illustrative sample](images/day-16.png)
@@ -535,8 +511,7 @@ file notes.zip
 ```
 The `file` command attempts to identify the type of a file from its contents.
 
-### Suggested practical activity
-Inspect the archive type and check the destination folder before extraction. Do not run unknown scripts or executables just because they are inside an archive.
+
 
 ### image
 ![Day 17 illustrative sample](images/day-17.png)
@@ -564,8 +539,7 @@ ssh username@approved-lab-host
 ```
 The second line is a syntax example only. Replace it only with details supplied for an authorised lab.
 
-### Suggested practical activity
-Review the SSH login process actually used in the training, if any. Do not include real hostnames, passwords, keys or sensitive connection details in a public diary.
+
 
 ###  image
 ![Day 18 illustrative sample](images/day-18.png)
@@ -595,8 +569,7 @@ Role: FTP server software
 Protocol concept: file transfer between client and server
 ```
 
-### Suggested practical activity
-Discuss the difference between an FTP client and server and identify why services exposed to a network should be configured and monitored carefully.
+
 
 ### image
 ![Day 19 illustrative sample](images/day-19.png)
@@ -623,8 +596,6 @@ telnet
 ```
 These commands illustrate tool/version or client invocation only; they do not represent a completed scan or connection.
 
-### Suggested practical activity
-Review the Nmap and Telnet concepts. If a scan was actually performed, record the authorised target, command and genuine output in a private or approved report. Do not invent open ports or findings.
 
 ### image
 ![Day 20 illustrative sample](images/day-20.png)
@@ -655,8 +626,6 @@ Remember:
 - never publish Wi-Fi passwords
 ```
 
-### Suggested practical activity
-Review the interface name shown in the authorised lab, if one was demonstrated. Do not attempt to obtain another person's Wi-Fi password or test a network without permission.
 
 ###  image
 ![Day 21 illustrative sample](images/day-21.png)
@@ -685,8 +654,7 @@ Common packet-list fields:
 No. | Time | Source | Destination | Protocol | Length
 ```
 
-### Suggested practical activity
-Open a permitted sample capture or approved lab capture. Identify the packet list and packet-details areas. Do not publish captures that contain credentials, personal data or other people's private traffic.
+
 
 ###  image
 ![Day 22 illustrative sample](images/day-22.png)
@@ -717,8 +685,7 @@ HTTP/1.1 200 OK
 Content-Type: text/html
 ```
 
-### Suggested practical activity
-Use a designated training application or authorised lab. Do not intercept traffic from other users, submit real credentials to an untrusted target or test a website without permission.
+
 
 ### image
 ![Day 23 illustrative sample](images/day-23.png)
@@ -752,8 +719,7 @@ Revision checklist:
 [ ] Burp Suite and HTTP requests
 ```
 
-### Suggested practical activity
-Compare this diary with the student's own notebook and attendance. Add genuine trainer feedback, questions resolved or additional activities. Remove anything that was not covered.
+
 
 ### image
 ![Day 24 illustrative sample](images/day-24.png)
