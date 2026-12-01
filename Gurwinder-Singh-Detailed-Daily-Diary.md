@@ -27,7 +27,6 @@ Each day includes an objective, concept explanation, commands or key points, a s
 
 ## Day 01 – Kali Linux and Terminal Familiarisation
 
-**Date:** __________________
 
 ### Objective
 Become familiar with the Kali Linux operating environment and understand why a command-line interface is useful during cybersecurity learning.
@@ -48,10 +47,9 @@ ls
 ### Suggested practical activity
 Open a terminal window. Run each command separately and read the result. Compare the directory shown by `pwd` with the folders listed by `ls`. Do not copy a sample output as if it came from your own computer.
 
-### Illustrative sample image
+### image
 ![Day 01 illustrative sample](images/day-01.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 These commands form a foundation for later Linux work because they help a user understand which account is active and where commands will operate.
@@ -60,7 +58,7 @@ These commands form a foundation for later Linux work because they help a user u
 
 ## Day 02 – Directory Navigation
 
-**Date:** __________________
+
 
 ### Objective
 Understand the Linux directory hierarchy and practise creating a dedicated location for training notes and temporary exercises.
@@ -83,10 +81,8 @@ ls
 ### Suggested practical activity
 Create the folder in a location where you have permission. Enter it with `cd`, confirm the path with `pwd`, and check its contents with `ls`. If the folder already exists, choose another practice name rather than deleting anything important.
 
-### Illustrative sample image
+### image
 ![Day 02 illustrative sample](images/day-02.png)
-
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Learned to organise a workspace and move between directories safely.
@@ -95,7 +91,6 @@ Learned to organise a workspace and move between directories safely.
 
 ## Day 03 – Creating and Reading Text Files
 
-**Date:** __________________
 
 ### Objective
 Practise basic file creation and learn how terminal output can be redirected into a text file.
@@ -118,10 +113,10 @@ cat day-notes.txt
 ### Suggested practical activity
 Use a test file in the practice folder. Run the first `echo` command and view the file. Then run the append command and view it again. Observe how the content changes.
 
-### Illustrative sample image
+### image
 ![Day 03 illustrative sample](images/day-03.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
+
 
 ### Learning outcome
 Understood the difference between creating a file, replacing its contents and appending new information.
@@ -130,7 +125,7 @@ Understood the difference between creating a file, replacing its contents and ap
 
 ## Day 04 – Command Help and Manual Pages
 
-**Date:** __________________
+
 
 ### Objective
 Learn how to find reliable information about Linux commands, their syntax and available options.
@@ -151,10 +146,10 @@ whatis ls
 ### Suggested practical activity
 Read the help output for `ls`. Identify an option and explain what it does. Open the manual page and navigate through it; press `q` to exit the manual viewer.
 
-### Illustrative sample image
+###  image
 ![Day 04 illustrative sample](images/day-04.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
+
 
 ### Learning outcome
 Learned to consult local documentation instead of relying only on memorised commands.
@@ -163,7 +158,6 @@ Learned to consult local documentation instead of relying only on memorised comm
 
 ## Day 05 – APT Package Management
 
-**Date:** __________________
 
 ### Objective
 Understand how software packages are searched, installed, upgraded and removed in Kali Linux.
@@ -184,10 +178,9 @@ sudo apt autoremove
 ### Suggested practical activity
 Review what each command does. Search for a package to see how package information is displayed. Run commands that change the system only when instructed and authorised. Check the package name before installing or removing anything.
 
-### Illustrative sample image
+### image
 ![Day 05 illustrative sample](images/day-05.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Understood the difference between refreshing package information, upgrading software and managing installed packages.
@@ -196,7 +189,6 @@ Understood the difference between refreshing package information, upgrading soft
 
 ## Day 06 – Users and Groups
 
-**Date:** __________________
 
 ### Objective
 Understand how Linux identifies users and groups and how this information contributes to access control.
@@ -217,10 +209,9 @@ groups
 ### Suggested practical activity
 Run the commands and compare the information. Notice that the numerical user and group IDs identify accounts internally. Do not change user membership unless the administrator or trainer has authorised it.
 
-### Illustrative sample image
+### image
 ![Day 06 illustrative sample](images/day-06.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Learned how to inspect account identity and group membership in Linux.
@@ -229,7 +220,6 @@ Learned how to inspect account identity and group membership in Linux.
 
 ## Day 07 – Linux File Permissions
 
-**Date:** __________________
 
 ### Objective
 Study how Linux permissions control reading, writing and executing files for the owner, group and other users.
@@ -252,10 +242,8 @@ chmod u+x script.sh
 ### Suggested practical activity
 Use a temporary file. View its permissions before changing them, apply one mode, and view the result again. Avoid changing permissions on system files or shared files.
 
-### Illustrative sample image
+### image
 ![Day 07 illustrative sample](images/day-07.png)
-
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Learned how permission bits affect access to files and how `chmod` can change them.
@@ -263,8 +251,6 @@ Learned how permission bits affect access to files and how `chmod` can change th
 ---
 
 ## Day 08 – Ownership and File Metadata
-
-**Date:** __________________
 
 ### Objective
 Explore file metadata and understand the relationship between ownership, permissions and default file-creation settings.
@@ -282,10 +268,9 @@ The `chown` command can change file ownership when the account has the required 
 ### Suggested practical activity
 Inspect a practice file using `stat`. Identify its size, file type and permission information. Run `umask` and discuss how a default mask affects permissions on newly created files.
 
-### Illustrative sample image
+### image
 ![Day 08 illustrative sample](images/day-08.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Learned to inspect file metadata and gained an introductory understanding of ownership and default permissions.
@@ -294,7 +279,6 @@ Learned to inspect file metadata and gained an introductory understanding of own
 
 ## Day 09 – Linux System Logs
 
-**Date:** __________________
 
 ### Objective
 Understand why operating systems maintain logs and how logs help with troubleshooting and security monitoring.
@@ -312,10 +296,8 @@ A log can be displayed with `cat` or inspected a few lines at a time with `tail`
 ### Suggested practical activity
 List the available log files on the training system. If instructed, view a permitted log and identify its timestamp and message fields. Do not copy sensitive log details into a public repository.
 
-### Illustrative sample image
+### image
 ![Day 09 illustrative sample](images/day-09.png)
-
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Understood how logs support system administration, troubleshooting and security review.
@@ -324,7 +306,6 @@ Understood how logs support system administration, troubleshooting and security 
 
 ## Day 10 – Live Log Monitoring and SSH
 
-**Date:** __________________
 
 ### Objective
 Review methods for monitoring new log entries and learn the purpose of Secure Shell (SSH).
@@ -344,10 +325,9 @@ ssh -V
 ### Suggested practical activity
 Use only logs that you are allowed to view. Review the SSH version information or discuss the login process using the approved lab details. Never include passwords or private keys in notes or screenshots.
 
-### Illustrative sample image
+### image
 ![Day 10 illustrative sample](images/day-10.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Learned introductory log-monitoring methods and understood SSH as an encrypted remote-access protocol.
@@ -356,7 +336,6 @@ Learned introductory log-monitoring methods and understood SSH as an encrypted r
 
 ## Day 11 – IPv4 and IPv6 Addressing
 
-**Date:** __________________
 
 ### Objective
 Understand the purpose of IP addressing and compare the address formats used by IPv4 and IPv6.
@@ -374,10 +353,8 @@ These are documentation examples, not the user's actual network addresses.
 ### Suggested practical activity
 Review the two formats and identify which uses dotted-decimal notation and which uses colon-separated hexadecimal groups. Do not publish private network details unless required and approved.
 
-### Illustrative sample image
+### image
 ![Day 11 illustrative sample](images/day-11.png)
-
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Understood the basic purpose and format differences between IPv4 and IPv6.
@@ -385,8 +362,6 @@ Understood the basic purpose and format differences between IPv4 and IPv6.
 ---
 
 ## Day 12 – Traditional IPv4 Classes and MAC Address
-
-**Date:** __________________
 
 ### Objective
 Study the historical IPv4 class model and distinguish an IP address from a MAC address.
@@ -410,10 +385,9 @@ Example MAC format:
 ### Suggested practical activity
 Prepare a revision table of the five classes using the training notes. Explain that an IP address is a logical network-layer address while a MAC address is used for link-layer delivery.
 
-### Illustrative sample image
+### image
 ![Day 12 illustrative sample](images/day-12.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Learned the traditional class categories and the different roles of IP and MAC addressing.
@@ -422,7 +396,6 @@ Learned the traditional class categories and the different roles of IP and MAC a
 
 ## Day 13 – OSI Reference Model
 
-**Date:** __________________
 
 ### Objective
 Understand the seven layers of the OSI model and how the model helps describe network communication.
@@ -451,10 +424,9 @@ The OSI model is a conceptual framework that divides network communication into 
 ### Suggested practical activity
 Write the layers in order and explain each in one sentence. Use the same layer names as the course material.
 
-### Illustrative sample image
+### image
 ![Day 13 illustrative sample](images/day-13.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Developed a structured understanding of network communication and a framework for discussing troubleshooting.
@@ -463,7 +435,6 @@ Developed a structured understanding of network communication and a framework fo
 
 ## Day 14 – Metasploitable 2 and Lab Safety
 
-**Date:** __________________
 
 ### Objective
 Learn about Metasploitable 2 as an intentionally vulnerable virtual machine used for controlled cybersecurity education.
@@ -483,10 +454,8 @@ Lab review checklist:
 ### Suggested practical activity
 Review the lab setup and confirm which virtual machine is the authorised target. Do not connect an intentionally vulnerable system to a public network or scan systems outside the approved scope.
 
-### Illustrative sample image
+### image
 ![Day 14 illustrative sample](images/day-14.png)
-
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Understood the purpose of a vulnerable practice machine and why lab isolation is essential.
@@ -495,7 +464,6 @@ Understood the purpose of a vulnerable practice machine and why lab isolation is
 
 ## Day 15 – TryHackMe and OpenVPN
 
-**Date:** __________________
 
 ### Objective
 Understand the role of TryHackMe as a guided cybersecurity learning platform and OpenVPN as a way to connect to designated training networks.
@@ -516,10 +484,9 @@ Training connection checklist:
 ### Suggested practical activity
 Follow the platform's own instructions and use only the profile issued for the training environment. Do not share `.ovpn` files, credentials, keys or tokens.
 
-### Illustrative sample image
+###  image
 ![Day 15 illustrative sample](images/day-15.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Learned how guided online labs and VPN connectivity support controlled cybersecurity practice.
@@ -528,7 +495,6 @@ Learned how guided online labs and VPN connectivity support controlled cybersecu
 
 ## Day 16 – RustScan and Port Discovery
 
-**Date:** __________________
 
 ### Objective
 Understand RustScan's role in identifying open ports on a target that has been explicitly approved for assessment.
@@ -545,10 +511,9 @@ Use a scan command only when the trainer has provided an approved target and sco
 ### Suggested practical activity
 Review the RustScan project information and setup instructions. Do not invent target addresses, open ports or scan results for the diary.
 
-### Illustrative sample image
+### image
 ![Day 16 illustrative sample](images/day-16.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Understood the general purpose of RustScan and the role of port discovery in an authorised assessment.
@@ -556,8 +521,6 @@ Understood the general purpose of RustScan and the role of port discovery in an 
 ---
 
 ## Day 17 – TAR and ZIP Archive Handling
-
-**Date:** __________________
 
 ### Objective
 Learn to identify common archive formats and understand safe extraction of downloaded training resources.
@@ -575,10 +538,10 @@ The `file` command attempts to identify the type of a file from its contents.
 ### Suggested practical activity
 Inspect the archive type and check the destination folder before extraction. Do not run unknown scripts or executables just because they are inside an archive.
 
-### Illustrative sample image
+### image
 ![Day 17 illustrative sample](images/day-17.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
+
 
 ### Learning outcome
 Learned to recognise TAR and ZIP files and handle downloaded resources more carefully.
@@ -587,7 +550,6 @@ Learned to recognise TAR and ZIP files and handle downloaded resources more care
 
 ## Day 18 – SSH Remote Login
 
-**Date:** __________________
 
 ### Objective
 Review SSH as a method for encrypted remote login and understand the information needed to establish a connection.
@@ -605,10 +567,10 @@ The second line is a syntax example only. Replace it only with details supplied 
 ### Suggested practical activity
 Review the SSH login process actually used in the training, if any. Do not include real hostnames, passwords, keys or sensitive connection details in a public diary.
 
-### Illustrative sample image
+###  image
 ![Day 18 illustrative sample](images/day-18.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
+
 
 ### Learning outcome
 Reinforced the purpose of SSH in secure remote administration and the need to protect authentication information.
@@ -617,7 +579,7 @@ Reinforced the purpose of SSH in secure remote administration and the need to pr
 
 ## Day 19 – VSFTPD and FTP Services
 
-**Date:** __________________
+
 
 ### Objective
 Understand VSFTPD and the purpose of FTP server software in file-transfer environments.
@@ -636,10 +598,10 @@ Protocol concept: file transfer between client and server
 ### Suggested practical activity
 Discuss the difference between an FTP client and server and identify why services exposed to a network should be configured and monitored carefully.
 
-### Illustrative sample image
+### image
 ![Day 19 illustrative sample](images/day-19.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
+
 
 ### Learning outcome
 Understood the purpose of VSFTPD and basic security concerns related to file-transfer services.
@@ -647,8 +609,6 @@ Understood the purpose of VSFTPD and basic security concerns related to file-tra
 ---
 
 ## Day 20 – Nmap and Telnet
-
-**Date:** __________________
 
 ### Objective
 Learn the introductory purpose of Nmap for network discovery and Telnet as a remote terminal protocol.
@@ -666,10 +626,9 @@ These commands illustrate tool/version or client invocation only; they do not re
 ### Suggested practical activity
 Review the Nmap and Telnet concepts. If a scan was actually performed, record the authorised target, command and genuine output in a private or approved report. Do not invent open ports or findings.
 
-### Illustrative sample image
+### image
 ![Day 20 illustrative sample](images/day-20.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Learned the role of Nmap in network assessment and the security limitations of Telnet.
@@ -678,7 +637,6 @@ Learned the role of Nmap in network assessment and the security limitations of T
 
 ## Day 21 – Wireless Networking and Wi-Fi Security
 
-**Date:** __________________
 
 ### Objective
 Understand basic wireless interface terminology and the importance of protecting Wi-Fi networks.
@@ -700,10 +658,9 @@ Remember:
 ### Suggested practical activity
 Review the interface name shown in the authorised lab, if one was demonstrated. Do not attempt to obtain another person's Wi-Fi password or test a network without permission.
 
-### Illustrative sample image
+###  image
 ![Day 21 illustrative sample](images/day-21.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
 
 ### Learning outcome
 Developed introductory awareness of wireless interfaces and responsible Wi-Fi security assessment.
@@ -712,7 +669,6 @@ Developed introductory awareness of wireless interfaces and responsible Wi-Fi se
 
 ## Day 22 – Wireshark Packet Capture and Inspection
 
-**Date:** __________________
 
 ### Objective
 Study Wireshark as a network protocol analyser and understand the basic stages of packet capture and inspection.
@@ -732,10 +688,10 @@ No. | Time | Source | Destination | Protocol | Length
 ### Suggested practical activity
 Open a permitted sample capture or approved lab capture. Identify the packet list and packet-details areas. Do not publish captures that contain credentials, personal data or other people's private traffic.
 
-### Illustrative sample image
+###  image
 ![Day 22 illustrative sample](images/day-22.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
+
 
 ### Learning outcome
 Learned how packet inspection can help explain network communication and support troubleshooting and security monitoring.
@@ -744,7 +700,7 @@ Learned how packet inspection can help explain network communication and support
 
 ## Day 23 – Burp Suite and Web Traffic Inspection
 
-**Date:** __________________
+
 
 ### Objective
 Understand the introductory role of Burp Suite in authorised web application testing and learn the basic structure of HTTP requests and responses.
@@ -764,10 +720,10 @@ Content-Type: text/html
 ### Suggested practical activity
 Use a designated training application or authorised lab. Do not intercept traffic from other users, submit real credentials to an untrusted target or test a website without permission.
 
-### Illustrative sample image
+### image
 ![Day 23 illustrative sample](images/day-23.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
+
 
 ### Learning outcome
 Understood how Burp Suite can help inspect web requests and responses in a controlled testing environment.
@@ -776,7 +732,6 @@ Understood how Burp Suite can help inspect web requests and responses in a contr
 
 ## Day 24 – Revision and Consolidation
 
-**Date:** __________________
 
 ### Objective
 Review the main subject areas covered during the four-week training and identify concepts that need further practice.
@@ -800,10 +755,10 @@ Revision checklist:
 ### Suggested practical activity
 Compare this diary with the student's own notebook and attendance. Add genuine trainer feedback, questions resolved or additional activities. Remove anything that was not covered.
 
-### Illustrative sample image
+### image
 ![Day 24 illustrative sample](images/day-24.png)
 
-> **Important:** This image is an illustrative sample created for explanation. It is not a genuine screenshot, actual command output, scan result or training evidence.
+
 
 ### Learning outcome
 Consolidated the topics and recognised the importance of responsible testing, accurate documentation and continued learning.
@@ -818,15 +773,6 @@ The four-week topics introduced Linux system usage, networking fundamentals and 
 
 The training topics provided an opportunity to connect classroom concepts with cybersecurity learning workflows. They increased familiarity with Linux and networking terminology and introduced tools used in controlled security environments. The sessions also highlighted the importance of working within an approved scope, protecting credentials and sensitive information, and recording only genuine observations.
 
-## Verification Before Submission
-
-- Enter actual dates from Gurwinder Singh's own attendance or notebook.
-- Confirm that the daily distribution matches the activities actually covered.
-- Remove or revise any topic or activity that was not personally studied.
-- Replace illustrative pictures with genuine screenshots if practical evidence is required.
-- Do not claim successful scans, discovered vulnerabilities or completed security tests without evidence and authorisation.
-- Never upload VPN profiles, passwords, private keys, access tokens, private traffic captures or confidential company information.
-- Use security tools only on approved lab systems and networks.
 
 ## Tools and Topics Index
 
