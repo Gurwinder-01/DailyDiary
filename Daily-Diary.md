@@ -336,7 +336,7 @@ These are documentation examples, not the user's actual network addresses.
 
 
 ### image
-![Day 11 illustrative sample](images/day-11.png)
+![Day 11 illustrative sample](images/day-11.jpeg)
 
 ### Learning outcome
 Understood the basic purpose and format differences between IPv4 and IPv6.
@@ -366,7 +366,7 @@ Example MAC format:
 
 
 ### image
-![Day 12 illustrative sample](images/day-12.png)
+![Day 12 illustrative sample](images/day-12.jpeg)
 
 
 ### Learning outcome
@@ -405,7 +405,7 @@ The OSI model is a conceptual framework that divides network communication into 
 
 
 ### image
-![Day 13 illustrative sample](images/day-13.png)
+![Day 13 illustrative sample](images/day-13.jpeg)
 
 
 ### Learning outcome
@@ -434,7 +434,7 @@ Lab review checklist:
 
 
 ### image
-![Day 14 illustrative sample](images/day-14.png)
+![Day 14 illustrative sample](images/day-14.jpeg)
 
 ### Learning outcome
 Understood the purpose of a vulnerable practice machine and why lab isolation is essential.
@@ -462,7 +462,7 @@ Training connection checklist:
 
 
 ###  image
-![Day 15 illustrative sample](images/day-15.png)
+![Day 15 illustrative sample](images/day-15.jpeg)
 
 
 ### Learning outcome
@@ -488,7 +488,7 @@ Use a scan command only when the trainer has provided an approved target and sco
 
 
 ### image
-![Day 16 illustrative sample](images/day-16.png)
+![Day 16 illustrative sample](images/day-16.jpeg)
 
 
 ### Learning outcome
@@ -514,7 +514,7 @@ The `file` command attempts to identify the type of a file from its contents.
 
 
 ### image
-![Day 17 illustrative sample](images/day-17.png)
+![Day 17 illustrative sample](images/day-17.jpeg)
 
 
 
@@ -542,7 +542,7 @@ The second line is a syntax example only. Replace it only with details supplied 
 
 
 ###  image
-![Day 18 illustrative sample](images/day-18.png)
+![Day 18 illustrative sample](images/day-18.jpeg)
 
 
 
@@ -572,7 +572,7 @@ Protocol concept: file transfer between client and server
 
 
 ### image
-![Day 19 illustrative sample](images/day-19.png)
+![Day 19 illustrative sample](images/day-19.jpeg)
 
 
 
@@ -628,7 +628,7 @@ Remember:
 
 
 ###  image
-![Day 21 illustrative sample](images/day-21.png)
+![Day 21 illustrative sample](images/day-21.jpeg)
 
 
 ### Learning outcome
